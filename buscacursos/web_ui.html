@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuscaCursos SEPE · Gratis · Privados</title>
+<style>
+:root{--azul:#12507a;--azul2:#0a3554;--fondo:#f3f6f9;--tarjeta:#fff;--borde:#d8e1ea;--texto:#1d2d3a;--verde:#0d7a4d;--gris:#607487}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--texto)}
+header{background:linear-gradient(120deg,var(--azul2),var(--azul));color:#fff;padding:16px 22px}
+header h1{margin:0;font-size:1.35rem}header p{margin:4px 0 0;opacity:.85;font-size:.9rem}
+nav{display:flex;gap:6px;flex-wrap:wrap;background:#e7edf3;padding:8px 16px;border-bottom:1px solid var(--borde)}
+nav button{border:0;background:transparent;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:600;color:var(--azul2)}
+nav button.activo{background:var(--azul);color:#fff}
+main{padding:16px;max-width:1400px;margin:auto}
+.seccion{display:none}.seccion.activa{display:block}
+.tarjeta{background:var(--tarjeta);border:1px solid var(--borde);border-radius:10px;padding:14px;margin-bottom:14px}
+.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+label{display:block;font-size:.82rem;font-weight:600;margin-bottom:3px;color:#395066}
+input,select,textarea{width:100%;padding:7px 9px;border:1px solid #c4d0db;border-radius:6px;font:inherit;background:#fff}
+button.btn{background:var(--azul);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font-weight:600}
+button.btn:hover{background:var(--azul2)}
+button.btn.sec{background:#e7edf3;color:var(--azul2)}
+button.btn.verde{background:var(--verde)}
+.barra{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--borde);vertical-align:top}
+th{background:#eef3f7;position:sticky;top:0}
+tr:hover{background:#f7fafc}
+.badge{display:inline-block;padding:2px 7px;border-radius:99px;font-size:.72rem;font-weight:700;color:#fff}
+.b-sepe{background:#12507a}.b-gratuito{background:var(--verde)}.b-privado{background:#b5651d}
+.detalle{background:#f8fbfd;border-left:4px solid var(--azul);padding:12px;border-radius:6px;margin-top:12px;white-space:pre-wrap}
+.modal{position:fixed;inset:0;background:rgba(10,30,50,.55);display:none;align-items:center;justify-content:center;z-index:20;padding:12px}
+.modal.abierto{display:flex}
+.modal .caja{background:#fff;border-radius:10px;width:min(620px,100%);max-height:92vh;overflow:auto;padding:18px}
+.campo{margin-bottom:10px}.campo small{display:block;color:var(--gris)}
+.errores{background:#ffe7e7;color:#9b1c1c;padding:8px;border-radius:6px;display:none;margin-bottom:10px}
+.ok{background:#e2f6ec;color:var(--verde);padding:8px;border-radius:6px;margin:10px 0}
+pre{background:#0f2233;color:#d6ecf7;padding:12px;border-radius:8px;overflow:auto;font-size:.82rem}
+footer{text-align:center;color:var(--gris);font-size:.8rem;padding:18px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎓 BuscaCursos SEPE · Gratis · Privados</h1>
+  <p>Catálogo de cursos, centros de formación de España, exportación PDF/DOCX/CSV y preinscripción local</p>
+</header>
+<nav>
+  <button class="activo" data-tab="cursos">Cursos</button>
+  <button data-tab="centros">Centros de formación</button>
+  <button data-tab="actualizar">Actualizar</button>
+  <button data-tab="familias">Familias profesionales</button>
+  <button data-tab="verificar">Verificar datos</button>
+</nav>
+<main>
+<section id="cursos" class="seccion activa">
+  <div class="tarjeta">
+    <div class="form-grid">
+      <div><label>Palabras clave (cualquier campo)</label><input id="q" placeholder="ej. informática, cocina, administración"></div>
+      <div><label>Texto en descripción</label><input id="descripcion" placeholder="ej. certificado, prácticas"></div>
+      <div><label>Familia profesional</label><input id="familia" placeholder="ej. IFC o Informática"></div>
+      <div><label>Fuente</label><select id="fuente"><option value="">Todas</option><option value="sepe">SEPE</option><option value="gratuito">Gratuitos</option><option value="privado">Privados</option></select></div>
+      <div><label>Provincia</label><input id="provincia" placeholder="ej. Madrid"></div>
+      <div><label>CCAA</label><input id="ccaa" placeholder="ej. Andalucía"></div>
+      <div><label>Modalidad</label><select id="modalidad"><option value="">Todas</option><option value="presencial">Presencial</option><option value="teleformacion">Teleformación</option><option value="mixta">Mixta</option></select></div>
+      <div><label>Certificado</label><input id="certificado"></div>
+      <div><label>Horas mínimas</label><input id="horas_min" type="number" min="0"></div>
+      <div><label>Precio máximo (€)</label><input id="precio_max" type="number" min="0"></div>
+    </div>
+    <div class="barra">
+      <label style="display:flex;align-items:center;gap:6px;margin:0"><input type="checkbox" id="gratuito" style="width:auto"> Solo gratuitos</label>
+      <button class="btn" onclick="buscar()">🔍 Buscar</button>
+      <button class="btn sec" onclick="limpiar()">Limpiar</button>
+      <span id="total" style="margin-left:auto;font-weight:600"></span>
+    </div>
+  </div>
+  <div class="tarjeta">
+    <div class="barra">
+      <button class="btn sec" onclick="seleccionarTodos(true)">Seleccionar todos</button>
+      <button class="btn sec" onclick="seleccionarTodos(false)">Deseleccionar</button>
+      <button class="btn" onclick="exportarSeleccion('csv')">📄 Guardar listado CSV</button>
+      <button class="btn" onclick="exportarSeleccion('pdf')">📑 Listado PDF</button>
+      <span id="selInfo"></span>
+    </div>
+    <table><thead><tr><th style="width:32px"></th><th>Curso</th><th>Fuente</th><th>Familia</th><th>Centro / Provincia</th><th>Modalidad</th><th>Horas</th><th>Precio</th><th>Acciones</th></tr></thead>
+    <tbody id="tabla"></tbody></table>
+    <div id="detalle" class="detalle" style="display:none"></div>
+  </div>
+</section>
+
+<section id="centros" class="seccion">
+  <div class="tarjeta">
+    <div class="form-grid">
+      <div><label>Texto / nombre</label><input id="cen_q" placeholder="ej. SEPE, Lanbide, SAE"></div>
+      <div><label>Comunidad Autónoma</label><input id="cen_ccaa"></div>
+      <div><label>Provincia</label><input id="cen_prov"></div>
+      <div><label>Tipo</label><select id="cen_tipo"><option value="">Todos</option><option value="publico">Público</option><option value="privado">Privado</option><option value="concertado">Concertado</option></select></div>
+    </div>
+    <div class="barra"><button class="btn" onclick="buscarCentros()">Buscar centros</button><span id="cen_total"></span></div>
+    <table><thead><tr><th>ID</th><th>Centro</th><th>CCAA</th><th>Provincia</th><th>Tipo</th><th>Modalidades</th><th>Verificado</th></tr></thead><tbody id="tabla_centros"></tbody></table>
+  </div>
+</section>
+
+<section id="actualizar" class="seccion">
+  <div class="tarjeta">
+    <h3>Actualizador de centros y cursos</h3>
+    <p>Seleccione los adaptadores y ejecute la actualización. Los cambios se registran en la base de datos local.</p>
+    <div class="form-grid">
+      <div><label><input type="checkbox" class="ad" value="semilla" checked style="width:auto"> Semilla local</label></div>
+      <div><label><input type="checkbox" class="ad" value="json_feed" style="width:auto"> Feed JSON/CSV</label></div>
+      <div><label><input type="checkbox" class="ad" value="sepe_sede" style="width:auto"> Sede oficial SEPE (best-effort)</label></div>
+      <div><label><input type="checkbox" class="ad" value="fundae" style="width:auto"> Experiencia FUNDAE (best-effort)</label></div>
+    </div>
+    <div style="margin:10px 0"><label>Ruta o URL del feed (para json_feed; pruebe <code>data/feed_ejemplo.json</code>)</label><input id="feed"></div>
+    <div class="barra"><button class="btn verde" onclick="actualizar()">⟳ Actualizar ahora</button>
+      <label style="display:flex;align-items:center;gap:6px;margin:0"><input type="checkbox" id="dry_run" style="width:auto"> Simular (dry-run)</label></div>
+    <pre id="salida_actualizar">Pulse «Actualizar ahora» para ver el informe.</pre>
+  </div>
+</section>
+
+<section id="familias" class="seccion">
+  <div class="tarjeta">
+    <div class="barra"><label>Idioma:</label><select id="idioma" onchange="cargarFamilias()" style="width:220px">
+      <option value="es">Español</option><option value="en">English</option><option value="ast">Bable / Asturianu</option>
+      <option value="de">Deutsch</option><option value="and">Andaluz</option><option value="eu">Euskera</option>
+      <option value="ca">Català</option><option value="gl">Galego</option></select></div>
+    <div id="lista_familias"></div>
+  </div>
+</section>
+
+<section id="verificar" class="seccion">
+  <div class="tarjeta"><div class="barra"><button class="btn" onclick="verificar()">✓ Verificar datos actuales</button></div>
+  <pre id="salida_verificar">Pulse el botón para comprobar la integridad de cursos y centros.</pre></div>
+</section>
+</main>
+
+<div class="modal" id="modal_ins">
+  <div class="caja">
+    <h3>Darse de alta en el curso (preinscripción local)</h3>
+    <p id="ins_curso" style="font-weight:600"></p>
+    <p style="font-size:.85rem;color:#607487"> Esta acción guarda una ficha de preinscripción en su equipo y permite descargarla en PDF/DOCX para presentarla en el centro o en la sede electrónica oficial. <strong>No envía datos automáticamente al SEPE.</strong></p>
+    <div id="errores_ins" class="errores"></div>
+    <form id="form_ins" onsubmit="return false"></form>
+    <div class="barra">
+      <button class="btn" onclick="enviarInscripcion()">Guardar preinscripción</button>
+      <button class="btn sec" onclick="cerrarModal()">Cancelar</button>
+    </div>
+  </div>
+</div>
+<footer>BuscaCursos v1.0.0 · Datos orientativos: confirme siempre la oferta vigente en la fuente oficial · Licencia MIT</footer>
+<script>
+let cursos=[], seleccion=new Set(), camposFormulario=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('nav button').forEach(x=>x.classList.remove('activo'));
+  document.querySelectorAll('.seccion').forEach(x=>x.classList.remove('activa'));
+  b.classList.add('activo'); $(b.dataset.tab).classList.add('activa');
+  if(b.dataset.tab==='centros') buscarCentros();
+  if(b.dataset.tab==='familias') cargarFamilias();
+});
+async function api(url,opts){const r=await fetch(url,opts);return await r.json()}
+function paramsForm(){const p=new URLSearchParams();
+ ['q','descripcion','familia','fuente','provincia','ccaa','modalidad','certificado','horas_min','precio_max'].forEach(k=>{if($(k).value)p.set(k,$(k).value)});
+ if($('gratuito').checked)p.set('gratuito','true');return p}
+async function buscar(){
+ const d=await api('/api/cursos?'+paramsForm()); cursos=d.cursos||[]; seleccion.clear();
+ $('total').textContent=d.total+' curso(s)';
+ $('tabla').innerHTML=cursos.map(c=>`<tr>
+  <td><input type="checkbox" class="sel" data-id="${esc(c.id)}"></td>
+  <td><strong>${esc(c.titulo)}</strong><br><small>${esc(c.id)} · ${esc(c.familia)} ${esc(c.codigo_especialidad||'')}</small></td>
+  <td><span class="badge b-${esc(c.fuente)}">${esc(c.fuente.toUpperCase())}</span></td>
+  <td>${esc(c.familia)}</td><td>${esc(c.centro_nombre)}<br><small>${esc(c.provincia)} (${esc(c.ccaa)})</small></td>
+  <td>${esc(c.modalidad)}</td><td>${c.horas} h</td><td>${(c.gratuito||c.precio===0)?'Gratis':c.precio+' €'}</td>
+  <td><button class="btn sec" onclick="verCurso('${esc(c.id)}')">Ver</button>
+      <button class="btn sec" onclick="descargarCurso('${esc(c.id)}','pdf')">PDF</button>
+      <button class="btn sec" onclick="descargarCurso('${esc(c.id)}','docx')">DOCX</button>
+      <button class="btn verde" onclick="abrirInscripcion('${esc(c.id)}')">Darse de alta</button></td></tr>`).join('');
+ document.querySelectorAll('.sel').forEach(ch=>ch.onchange=()=>{
+  ch.checked?seleccion.add(ch.dataset.id):seleccion.delete(ch.dataset.id); actualizarSelInfo()});
+ $('detalle').style.display='none'; actualizarSelInfo();
+}
+function actualizarSelInfo(){$('selInfo').textContent=seleccion.size?`(${seleccion.size} seleccionados)`:''}
+function limpiar(){['q','descripcion','familia','fuente','provincia','ccaa','modalidad','certificado','horas_min','precio_max'].forEach(k=>$(k).value='');$('gratuito').checked=false;buscar()}
+function seleccionarTodos(v){seleccion.clear();document.querySelectorAll('.sel').forEach(ch=>{ch.checked=v;if(v)seleccion.add(ch.dataset.id)});actualizarSelInfo()}
+async function verCurso(id){const d=await api('/api/curso/'+encodeURIComponent(id));const c=d.curso,ce=d.centro;
+ $('detalle').style.display='block';
+ $('detalle').textContent=`${c.titulo}\n${'='.repeat(70)}\nID: ${c.id} | Fuente: ${c.fuente.toUpperCase()} | Precio: ${(c.gratuito||c.precio===0)?'Gratis':c.precio+' €'}\nFamilia: ${c.familia} (${c.codigo_especialidad||'—'})\nCentro: ${c.centro_nombre} (${c.provincia}, ${c.ccaa})\nModalidad: ${c.modalidad} | Horas: ${c.horas} | Plazas: ${c.plazas||'—'}\nCertificación: ${c.certificado||'—'}\nEnlace: ${c.url||'—'}\n\nDESCRIPCIÓN\n${c.descripcion}\n\nREQUISITOS\n${c.requisitos||'—'}\n\nDESTINATARIOS\n${c.destinatarios||'—'}`+(ce?`\n\nDATOS DEL CENTRO\n${ce.nombre} · ${ce.direccion||''} · ${ce.telefono||''} · ${ce.email||''} · ${ce.web||''}\n${ce.notas||''}`:'');
+}
+function descargarCurso(id,fmt){window.location='/export/curso/'+encodeURIComponent(id)+'.'+fmt}
+function exportarSeleccion(fmt){if(!seleccion.size){alert('Seleccione al menos un curso');return}
+ window.location='/export/listado?ids='+encodeURIComponent([...seleccion].join(','))+'&fmt='+fmt}
+async function abrirInscripcion(id){const d=await api('/api/formulario');camposFormulario=d.campos||[];
+ const c=await api('/api/curso/'+encodeURIComponent(id));
+ $('ins_curso').textContent=c.curso.titulo+' ['+c.curso.id+']';
+ $('form_ins').dataset.curso=id; $('errores_ins').style.display='none';
+ $('form_ins').innerHTML=camposFormulario.map(f=>{
+  let ctrl='';
+  if(f.type==='checkbox')ctrl=`<input type="checkbox" name="${f.name}" data-required="${f.required}">`;
+  else if(f.type==='select')ctrl=`<select name="${f.name}" data-required="${f.required}">${f.options.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')}</select>`;
+  else if(f.type==='textarea')ctrl=`<textarea name="${f.name}" rows="3"></textarea>`;
+  else ctrl=`<input type="${f.type}" name="${f.name}" data-required="${f.required}" ${f.name==='provincia'?`value="${esc(c.curso.provincia)}"`:''}>`;
+  return `<div class="campo"><label>${esc(f.label)}${f.required?' *':''}</label>${ctrl}${f.help?`<small>${esc(f.help)}</small>`:''}</div>`}).join('');
+ $('modal_ins').classList.add('abierto');
+}
+function cerrarModal(){$('modal_ins').classList.remove('abierto')}
+async function enviarInscripcion(){
+ const form=$('form_ins');const datos={curso_id:form.dataset.curso};
+ form.querySelectorAll('[name]').forEach(el=>{datos[el.name]=el.type==='checkbox'?el.checked:el.value.trim()});
+ const r=await api('/api/inscripcion',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(datos)});
+ if(r.error){$('errores_ins').style.display='block';$('errores_ins').textContent=r.error;return}
+ alert('Preinscripción local guardada: '+r.inscripcion.id+'\n\nRecuerde completar la inscripción oficial en el centro o sede electrónica.');
+ cerrarModal();
+}
+async function buscarCentros(){const p=new URLSearchParams();['q','ccaa','prov','tipo'].forEach(k=>{if($('cen_'+k).value)p.set(k==='q'?'q':k==='prov'?'provincia':k,$('cen_'+k).value)});
+ const d=await api('/api/centros?'+p);$('cen_total').textContent=d.total+' centro(s)';
+ $('tabla_centros').innerHTML=(d.centros||[]).map(c=>`<tr><td>${esc(c.id)}</td><td>${esc(c.nombre)}</td><td>${esc(c.ccaa)}</td><td>${esc(c.provincia)}</td><td>${esc(c.tipo)}</td><td>${esc((c.modalidades||[]).join(', '))}</td><td>${c.verificado?'✅':'Pendiente REEF'}</td></tr>`).join('')}
+async function actualizar(){const adaptadores=[...document.querySelectorAll('.ad:checked')].map(x=>x.value);
+ $('salida_actualizar').textContent='Actualizando...';
+ const r=await api('/api/actualizar',{method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({adaptadores,feed:$('feed').value.trim(),dry_run:$('dry_run').checked})});
+ $('salida_actualizar').textContent=JSON.stringify(r,null,2); if(!r.dry_run)buscar();
+}
+async function cargarFamilias(){const d=await api('/api/familias?idioma='+$('idioma').value);
+ $('lista_familias').innerHTML='<table><thead><tr><th>Código</th><th>Denominación</th><th>Descripción</th><th>Ejemplos</th></tr></thead><tbody>'+
+ (d.familias||[]).map(f=>`<tr><td><strong>${esc(f.codigo)}</strong></td><td>${esc(f.nombre)}</td><td>${esc(f.descripcion)}</td><td>${esc(f.ejemplos.join(', '))}</td></tr>`).join('')+'</tbody></table>';
+}
+async function verificar(){const d=await api('/api/verificar');$('salida_verificar').textContent=JSON.stringify(d,null,2)}
+buscar();
+</script>
+</body>
+</html>

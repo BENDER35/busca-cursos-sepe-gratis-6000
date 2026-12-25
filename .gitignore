@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.idsig
+*.class
+apps/java/target/
+apps/dotnet/**/bin/
+apps/dotnet/**/obj/
+dist/
+release/
+.idea/
+.vscode/
+.DS_Store

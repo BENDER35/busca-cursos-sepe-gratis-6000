@@ -1,0 +1,33 @@
+stages:
+  - test
+  - mirror
+
+variables:
+  GIT_DEPTH: "0"
+
+test-python:
+  stage: test
+  image: python:3.12
+  script:
+    - python3 -m unittest discover -s tests
+    - python3 -m buscacursos inicializar
+    - python3 -m buscacursos verificar
+
+mirror-to-github:
+  stage: mirror
+  image: python:3.12
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" || $CI_COMMIT_TAG'
+  variables:
+    GITHUB_TOKEN:
+      description: "Token de GitHub con permiso repo para el mirror"
+  script:
+    - apt-get update -qq && apt-get install -y -qq git
+    - git config --global user.name "BuscaCursos Mirror"
+    - git config --global user.email "buscacursos-mirror@users.noreply.gitlab.com"
+    - |
+      python3 scripts/mirror_sync.py \
+        --direction gitlab-to-github \
+        --branch main \
+        --github "${GITHUB_REPO:-https://github.com/BENDER35/busca-cursos-sepe-gratis-6000.git}" \
+        --gitlab "${CI_REPOSITORY_URL}"

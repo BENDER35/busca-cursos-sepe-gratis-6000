@@ -1,0 +1,15 @@
+#!/usr/bin/env sh
+# Lanzador portable Linux/macOS/Termux para BuscaCursos SEPE
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+export PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}"
+cd "$DIR" || exit 1
+if command -v python3 >/dev/null 2>&1; then
+  exec python3 -m buscacursos "$@"
+elif command -v python >/dev/null 2>&1; then
+  exec python -m buscacursos "$@"
+elif command -v java >/dev/null 2>&1 && [ -f "$DIR/apps/java/target/buscacursos-java.jar" ]; then
+  exec java -Dbuscacursos.raiz="$DIR" -jar "$DIR/apps/java/target/buscacursos-java.jar" "$@"
+else
+  echo "BuscaCursos requiere Python 3.9+ (recomendado) o Java 17+ con el JAR incluido." >&2
+  exit 1
+fi

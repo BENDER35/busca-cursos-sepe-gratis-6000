@@ -1,0 +1,53 @@
+.TH BUSCACURSOS 1 "2026-12-25" "BuscaCursos SEPE 1.0.0" "User Commands"
+.SH NAME
+buscacursos \- Buscador de cursos del SEPE, gratuitos y privados
+.SH SYNOPSIS
+.B buscacursos
+[\fIcomando\fR] [\fIopciones\fR]
+.SH DESCRIPTION
+BuscaCursos SEPE permite buscar cursos de formación para el empleo en España,
+consultar el catálogo de centros de formación, exportar fichas a PDF, DOCX y
+CSV, crear preinscripciones locales validadas y actualizar los datos desde
+feeds o adaptadores de fuentes públicas.
+.SH COMANDOS
+.TP
+.B inicializar
+Crea la base de datos SQLite y carga los ficheros semilla.
+.TP
+.B verificar
+Comprueba la integridad de los datos actuales.
+.TP
+.B buscar \-q TEXTO
+Busca cursos por palabras clave, descripción, fuente, familia, provincia,
+modalidad, horas y precio.
+.TP
+.B curso ID [\-\-pdf RUTA] [\-\-docx RUTA] [\-\-csv RUTA]
+Muestra la ficha completa y guarda la descripción en los formatos indicados.
+.TP
+.B exportar \-\-ids ID1,ID2 [\-\-o RUTA]
+Exporta una selección múltiple de cursos a CSV.
+.TP
+.B inscribir \-\-curso ID [\-\-interactivo]
+Registra una preinscripción local validada (DNI/NIE, email, teléfono, RGPD).
+.TP
+.B centros [\-\-ccaa NOMBRE] [\-\-q TEXTO]
+Consulta el catálogo de centros de formación.
+.TP
+.B actualizar [\-\-adaptador NOMBRE] [\-\-feed RUTA_O_URL] [\-\-dry\-run]
+Actualiza cursos y centros desde la semilla, un JSON/CSV o las fuentes públicas.
+.TP
+.B familias [\-\-idioma CODIGO] [\-\-detallado]
+Lista las 26 familias profesionales en es, en, ast, de, and, eu, ca o gl.
+.TP
+.B gui | web | interactivo
+Abre la interfaz gráfica Tkinter, la interfaz web local o el menú TUI.
+.SH ENVIRONMENT
+.TP
+.B BUSCACURSOS_RAIZ
+Directorio que contiene la carpeta \fIdata/\fR (por defecto, el directorio actual).
+.SH FILES
+.TP
+.I data/buscacursos.db
+Base de datos SQLite generada a partir de \fIdata/cursos.json\fR y \fIdata/centros.json\fR.
+.SH SEE ALSO
+README.md, GUIA_DIDACTICA.md, docs/familias_profesionales_*.md

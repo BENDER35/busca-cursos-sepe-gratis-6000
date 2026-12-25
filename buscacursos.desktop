@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=BuscaCursos SEPE
+GenericName=Buscador de cursos de formación
+Comment=Cursos del SEPE, gratuitos y privados; exportación PDF/DOCX/CSV y preinscripción local
+Exec=/usr/bin/buscacursos gui
+Terminal=false
+Categories=Education;Office;
+Keywords=SEPE;cursos;formacion;empleo;gratis;
+StartupNotify=true

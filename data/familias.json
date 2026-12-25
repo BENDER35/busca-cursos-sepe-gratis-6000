@@ -1,0 +1,708 @@
+{
+  "fuente": "SEPE · Catálogo de Especialidades Formativas",
+  "idiomas": [
+    "es",
+    "en",
+    "ast",
+    "de",
+    "and",
+    "eu",
+    "ca",
+    "gl"
+  ],
+  "familias": [
+    {
+      "codigo": "AFD",
+      "nombre": {
+        "es": "Actividades Físicas y Deportivas",
+        "en": "Physical and Sports Activities",
+        "ast": "Actividaes Físiques y Deportives",
+        "de": "Körperliche und sportliche Aktivitäten",
+        "and": "Actividaes Físicas y Deportivas",
+        "eu": "Jarduera Fisikoak eta Kirolak",
+        "ca": "Activitats Físiques i Esportives",
+        "gl": "Actividades Físicas e Deportivas"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a las actividades físicas, el deporte y la animación sociodeportiva. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering physical activity, sport and socio-sports animation. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a les actividaes físiques, el deporte y l'animación sociodeportiva. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Sport, Bewegung und soziosportliche Animation. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a las actividaes físicas, el deporte y la animación sociodeportiva. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, jarduera fisikoa, kirola eta kirol-animazio soziala jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a les activitats físiques, l'esport i l'animació socioesportiva. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a as actividades físicas, o deporte e a animación sociodeportiva. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "AFD041PO",
+        "AFD042PO"
+      ]
+    },
+    {
+      "codigo": "ADG",
+      "nombre": {
+        "es": "Administración y Gestión",
+        "en": "Administration and Management",
+        "ast": "Alministración y Xestión",
+        "de": "Verwaltung und Management",
+        "and": "Administración y Xestión",
+        "eu": "Administrazioa eta Kudeaketa",
+        "ca": "Administració i Gestió",
+        "gl": "Administración e Xestión"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la administración de empresas, la gestión documental y los procesos de oficina. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering business administration, document management and office processes. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a l'alministración d'empreses, la xestión documental y los procesos d'oficina. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Unternehmensverwaltung, Dokumentenmanagement und Büroprozesse. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la administración d'empresas, la xestión documental y los procesos d'oficina. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, enpresen administrazioa, dokumentuen kudeaketa eta bulegoko prozesuak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a l'administració d'empreses, la gestió documental i els processos d'oficina. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a administración de empresas, a xestión documental e os procesos de oficina. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "ADGD037PO",
+        "ADGG020PO",
+        "ADGD030PO"
+      ]
+    },
+    {
+      "codigo": "AGA",
+      "nombre": {
+        "es": "Agraria",
+        "en": "Agriculture",
+        "ast": "Agraria",
+        "de": "Landwirtschaft",
+        "and": "Agraria",
+        "eu": "Nekazaritza",
+        "ca": "Agrària",
+        "gl": "Agraria"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la producción agrícola, la ganadería y la gestión sostenible del medio rural. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering crop production, livestock farming and sustainable rural land management. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la producción agrícola, la ganadería y la xestión sostenible del mediu rural. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Ackerbau, Tierhaltung und nachhaltige Bewirtschaftung ländlicher Flächen. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la producción agrícola, la ganadería y la xestión sostenible del mediu rural. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, nekazaritza-ekoizpena, abeltzaintza eta landa-ingurunearen kudeaketa jasangarria jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la producció agrària, la ramaderia i la gestió sostenible del medi rural. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a produción agrícola, a gandería e a xestión sustentable do medio rural. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "AGAJ010PO",
+        "AGAD020PO"
+      ]
+    },
+    {
+      "codigo": "ARG",
+      "nombre": {
+        "es": "Artes Gráficas",
+        "en": "Graphic Arts",
+        "ast": "Artes Gráfiques",
+        "de": "Grafische Künste",
+        "and": "Artes Gráficas",
+        "eu": "Arte Grafikoak",
+        "ca": "Arts Gràfiques",
+        "gl": "Artes Gráficas"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la impresión, la preimpresión, el diseño editorial y las artes de la comunicación visual. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering printing, prepress, editorial design and visual communication crafts. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la impresión, la prepresión, el diseñu editorial y les artes de comunicación visual. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Druck, Vorstufe, Editorialdesign und visuelle Kommunikation. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la impresión, la prepresión, el diseño editorial y las artes de la comunicación visual. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, inprimaketa, aurre-inprimaketa, argitalpen-diseinua eta komunikazio bisualaren arteak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la impressió, la preimpressió, el disseny editorial i les arts de la comunicació visual. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a impresión, a preimpresión, o deseño editorial e as artes da comunicación visual. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "ARGD010PO"
+      ]
+    },
+    {
+      "codigo": "ART",
+      "nombre": {
+        "es": "Artes y Artesanías",
+        "en": "Arts and Crafts",
+        "ast": "Artes y Artesaníes",
+        "de": "Kunst und Handwerk",
+        "and": "Artes y Artesanías",
+        "eu": "Arteak eta Eskulanak",
+        "ca": "Arts i Artesanies",
+        "gl": "Artes e Artesanías"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la creación artística, el diseño y las técnicas artesanales tradicionales. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering artistic creation, design and traditional craft techniques. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la creación artística, el diseñu y les téuniques artesanales tradicionales. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für künstlerisches Schaffen, Design und traditionelle Handwerkstechniken. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la creación artística, el diseño y las técnicas artesanales tradicionales. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, sormen artistikoa, diseinua eta eskulan-teknika tradizionalak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la creació artística, el disseny i les tècniques artesanals tradicionals. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a creación artística, o deseño e as técnicas artesanais tradicionais. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "ARTD010PO"
+      ]
+    },
+    {
+      "codigo": "COM",
+      "nombre": {
+        "es": "Comercio y Marketing",
+        "en": "Commerce and Marketing",
+        "ast": "Comerciu y Marketing",
+        "de": "Handel und Marketing",
+        "and": "Comercio y Marketing",
+        "eu": "Merkataritza eta Marketinga",
+        "ca": "Comerç i Màrqueting",
+        "gl": "Comercio e Marketing"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la venta, la atención al cliente, la logística comercial y el marketing digital. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering sales, customer service, commercial logistics and digital marketing. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la venta, l'atención al cliente, la loxística comercial y el marketing dixital. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Verkauf, Kundenbetreuung, Handelslogistik und digitales Marketing. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la venta, la atención al cliente, la logística comercial y el marketing digital. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, salmentak, bezeroarentzako arreta, merkataritza-logistika eta marketin digitala jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la venda, l'atenció al client, la logística comercial i el màrqueting digital. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a venda, a atención ao cliente, a loxística comercial e o marketing dixital. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "COMD011PO",
+        "COML010PO"
+      ]
+    },
+    {
+      "codigo": "EOC",
+      "nombre": {
+        "es": "Edificación y Obra Civil",
+        "en": "Building and Civil Engineering",
+        "ast": "Edificación y Obra Civil",
+        "de": "Hochbau und Tiefbau",
+        "and": "Edificación y Obra Civil",
+        "eu": "Eraikuntza eta Obra Zibila",
+        "ca": "Edificació i Obra Civil",
+        "gl": "Edificación e Obra Civil"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la construcción de edificios, las infraestructuras y la rehabilitación de inmuebles. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering building construction, civil infrastructure and property refurbishment. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la construcción d'edificios, les infraestructures y la rehabilitación d'inmuebles. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Hochbau, Infrastruktur und Gebäudesanierung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la construcción d'edificios, las infraestructuras y la rehabilitación d'inmuebles. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, eraikinen eraikuntza, azpiegiturak eta eraikinen birgaitzea jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la construcció d'edificis, les infraestructures i la rehabilitació d'immobles. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a construción de edificios, as infraestruturas e a rehabilitación de inmobles. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "EOCD010PO",
+        "EOCJ010PO"
+      ]
+    },
+    {
+      "codigo": "ELE",
+      "nombre": {
+        "es": "Electricidad y Electrónica",
+        "en": "Electricity and Electronics",
+        "ast": "Electricidá y Electrónica",
+        "de": "Elektrotechnik und Elektronik",
+        "and": "Electricidad y Electrónica",
+        "eu": "Elektrizitatea eta Elektronika",
+        "ca": "Electricitat i Electrònica",
+        "gl": "Electricidade e Electrónica"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a los sistemas eléctricos, la electrónica industrial y el montaje de instalaciones. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering electrical systems, industrial electronics and installation assembly. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a los sistemes eléctricos, la electrónica industrial y el montaxe d'instalaciones. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für elektrische Systeme, Industrieelektronik und Installationstechnik. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a los sistemas eléctricos, la electrónica industrial y el montaje d'instalaciones. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, sistema elektrikoak, industria-elektronika eta instalazioen muntaketa jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a els sistemes elèctrics, l'electrònica industrial i el muntatge d'instal·lacions. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a os sistemas eléctricos, a electrónica industrial e a montaxe de instalacións. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "ELEDO01",
+        "ELED010PO"
+      ]
+    },
+    {
+      "codigo": "ENA",
+      "nombre": {
+        "es": "Energía y Agua",
+        "en": "Energy and Water",
+        "ast": "Enerxía y Agua",
+        "de": "Energie und Wasser",
+        "and": "Energía y Agua",
+        "eu": "Energia eta Ura",
+        "ca": "Energia i Aigua",
+        "gl": "Enerxía e Auga"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la generación y distribución de energía, las energías renovables y la gestión del agua. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering energy generation and distribution, renewables and water management. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la xeneración y distribución d'enerxía, les enerxíes anovables y la xestión de l'agua. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Energieerzeugung und -verteilung, erneuerbare Energien und Wassermanagement. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la generación y distribución d'energía, las energías renovables y la xestión del agua. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, energiaren sorkuntza eta banaketa, energia berriztagarriak eta uraren kudeaketa jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la generació i distribució d'energia, les energies renovables i la gestió de l'aigua. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a xeración e distribución de enerxía, as enerxías renovables e a xestión da auga. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "ENAD010PO"
+      ]
+    },
+    {
+      "codigo": "FME",
+      "nombre": {
+        "es": "Fabricación Mecánica",
+        "en": "Mechanical Manufacturing",
+        "ast": "Fabricación Mecánica",
+        "de": "Mechanische Fertigung",
+        "and": "Fabricación Mecánica",
+        "eu": "Fabrikazio Mekanikoa",
+        "ca": "Fabricació Mecànica",
+        "gl": "Fabricación Mecánica"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a el mecanizado, la fabricación de piezas, el control dimensional y la automatización industrial. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering machining, parts manufacturing, dimensional inspection and industrial automation. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a el mecanizáu, la fabricación de pieces, el control dimensional y l'automatización industrial. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Zerspanung, Teilefertigung, Maßprüfung und industrielle Automatisierung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a el mecanizado, la fabricación de piezas, el control dimensional y la automatización industrial. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, mekanizazioa, piezen fabrikazioa, dimentsio-kontrola eta industria-automatizazioa jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a el mecanitzat, la fabricació de peces, el control dimensional i l'automatització industrial. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a mecanización, a fabricación de pezas, o control dimensional e a automatización industrial. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "FMED010PO",
+        "FMEJ010PO"
+      ]
+    },
+    {
+      "codigo": "HOT",
+      "nombre": {
+        "es": "Hostelería y Turismo",
+        "en": "Hospitality and Tourism",
+        "ast": "Hostelería y Turismu",
+        "de": "Gastgewerbe und Tourismus",
+        "and": "Hostelería y Turismo",
+        "eu": "Ostalaritza eta Turismoa",
+        "ca": "Hostaleria i Turisme",
+        "gl": "Hostalería e Turismo"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la cocina, el servicio de restauración, la gestión hotelera y la orientación turística. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering cooking, food and beverage service, hotel management and tourism guidance. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la cocina, el serviciu de restauración, la xestión hotelera y l'orientación turística. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Küche, Gastronomieservice, Hotelmanagement und Tourismusberatung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la cocina, el servicio de restauración, la xestión hotelera y la orientación turística. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, sukaldaritza, ostalaritza-zerbitzua, hotel-kudeaketa eta turismo-orientazioa jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la cuina, el servei de restauració, la gestió hotelera i l'orientació turística. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a cociña, o servizo de restauración, a xestión hoteleira e a orientación turística. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "HOTD011PO",
+        "HOTJ010PO"
+      ]
+    },
+    {
+      "codigo": "IMP",
+      "nombre": {
+        "es": "Imagen Personal",
+        "en": "Personal Image",
+        "ast": "Imaxe Personal",
+        "de": "Personenbild und Kosmetik",
+        "and": "Imagen Personal",
+        "eu": "Irudi Pertsonala",
+        "ca": "Imatge Personal",
+        "gl": "Imaxe Persoal"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la peluquería, la estética, el maquillaje y el asesoramiento de imagen. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering hairdressing, aesthetics, make-up and image consulting. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la peluquería, l'estética, el maquillaxe y l'asesoramientu d'imaxe. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Friseurhandwerk, Kosmetik, Schminken und Imageberatung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la peluquería, la estética, el maquillaje y el asesoramiento d'imagen. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, ile-apaindegia, estetika, makillajea eta irudi-aholkularitza jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la perruqueria, l'estètica, el maquillatge i l'assessorament d'imatge. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a perruquería, a estética, a maquillaxe e o asesoramento de imaxe. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "IMPD010PO"
+      ]
+    },
+    {
+      "codigo": "IMS",
+      "nombre": {
+        "es": "Imagen y Sonido",
+        "en": "Image and Sound",
+        "ast": "Imaxe y Soníu",
+        "de": "Bild und Ton",
+        "and": "Imagen y Sonido",
+        "eu": "Irudia eta Soinua",
+        "ca": "Imatge i So",
+        "gl": "Imaxe e Son"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la producción audiovisual, la fotografía, el sonido y la realización de contenidos. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering audiovisual production, photography, sound engineering and content creation. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la producción audiovisual, la fotografía, el soníu y la realización de conteníos. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für audiovisuelle Produktion, Fotografie, Tontechnik und Inhaltserstellung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la producción audiovisual, la fotografía, el sonido y la realización de contenidos. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, ikus-entzunezko ekoizpena, argazkilaritza, soinu-teknika eta edukien sorkuntza jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la producció audiovisual, la fotografia, el so i la realització de continguts. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a produción audiovisual, a fotografía, o son e a realización de contidos. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "IMSD010PO"
+      ]
+    },
+    {
+      "codigo": "INA",
+      "nombre": {
+        "es": "Industrias Alimentarias",
+        "en": "Food Industries",
+        "ast": "Industries Alimentaries",
+        "de": "Lebensmittelindustrie",
+        "and": "Industrias Alimentarias",
+        "eu": "Elikagaien Industriak",
+        "ca": "Indústries Alimentàries",
+        "gl": "Industrias Alimentarias"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la elaboración, el envasado y el control de calidad de los productos alimenticios. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering food processing, packaging and quality control of food products. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a l'ellaboración, l'envasáu y el control de calidá de los productos alimenticios. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Lebensmittelverarbeitung, Verpackung und Qualitätskontrolle. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la elaboración, el envasado y el control de calidad de los productos alimenticios. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, elikagaien ekoizpena, ontziratzea eta kalitate-kontrola jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a l'elaboració, l'envasament i el control de qualitat dels productes alimentaris. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a elaboración, o envasado e o control de calidade dos produtos alimenticios. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "INAD010PO"
+      ]
+    },
+    {
+      "codigo": "IEX",
+      "nombre": {
+        "es": "Industrias Extractivas",
+        "en": "Extractive Industries",
+        "ast": "Industries Extractives",
+        "de": "Gewinnungsindustrie",
+        "and": "Industrias Extractivas",
+        "eu": "Erauzketa-Industriak",
+        "ca": "Indústries Extractives",
+        "gl": "Industrias Extractivas"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la extracción de minerales, la explotación de canteras y la seguridad en minas. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering mineral extraction, quarry operations and mine safety. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la estracción de minerales, la esplotación de canteres y la seguridá en mines. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Mineralgewinnung, Steinbruchbetrieb und Bergbausicherheit. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la extracción de minerales, la explotación de canteras y la seguridad en minas. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, mineralen erauzketa, harrobiaren ustiapena eta meategietako segurtasuna jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a l'extracció de minerals, l'explotació de pedreres i la seguretat a les mines. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a extracción de minerais, a explotación de canteiras e a seguridade nas minas. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "IEXD010PO"
+      ]
+    },
+    {
+      "codigo": "IFC",
+      "nombre": {
+        "es": "Informática y Comunicaciones",
+        "en": "Computing and Communications",
+        "ast": "Informática y Comunicaciones",
+        "de": "Informatik und Kommunikation",
+        "and": "Informática y Comunicaciones",
+        "eu": "Informatika eta Komunikazioak",
+        "ca": "Informàtica i Comunicacions",
+        "gl": "Informática e Comunicacións"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a el desarrollo de software, las redes, la ciberseguridad y las telecomunicaciones. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering software development, networking, cybersecurity and telecommunications. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a el desendolcu de software, les redes, la ciberseguridá y les telecomunicaciones. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Softwareentwicklung, Netzwerktechnik, Cybersicherheit und Telekommunikation. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a el desarrollo de software, las redes, la ciberseguridad y las telecomunicaciones. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, software-garapena, sareak, zibersegurtasuna eta telekomunikazioak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a el desenvolupament de programari, les xarxes, la ciberseguretat i les telecomunicacions. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a o desenvolvemento de software, as redes, a ciberseguridade e as telecomunicacións. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "IFCD0110",
+        "IFCT45",
+        "IFCD0210",
+        "IFCJ010PO"
+      ]
+    },
+    {
+      "codigo": "IMA",
+      "nombre": {
+        "es": "Instalación y Mantenimiento",
+        "en": "Installation and Maintenance",
+        "ast": "Instalación y Mantenimientu",
+        "de": "Installation und Instandhaltung",
+        "and": "Instalación y Mantenimiento",
+        "eu": "Instalazioa eta Mantentzea",
+        "ca": "Instal·lació i Manteniment",
+        "gl": "Instalación e Mantemento"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a el montaje y mantenimiento de equipos, climatización, fontanería y sistemas industriales. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering equipment installation and maintenance, HVAC, plumbing and industrial systems. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a el montaxe y mantenimientu d'equipos, climatización, fontanería y sistemes industriales. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Montage und Wartung von Anlagen, Klimatechnik, Sanitär- und Industriesystemen. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a el montaje y mantenimiento d'equipos, climatización, fontanería y sistemas industriales. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, ekipamenduen instalazioa eta mantentzea, klimatizazioa, iturgintza eta sistema industrialak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a el muntatge i manteniment d'equips, climatització, fontaneria i sistemes industrials. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a montaxe e mantemento de equipos, climatización, fontanería e sistemas industriais. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "IMAD010PO",
+        "IMAJ010PO"
+      ]
+    },
+    {
+      "codigo": "MAM",
+      "nombre": {
+        "es": "Madera, Mueble y Corcho",
+        "en": "Wood, Furniture and Cork",
+        "ast": "Madera, Mueble y Corchu",
+        "de": "Holz, Möbel und Kork",
+        "and": "Madera, Mueble y Corcho",
+        "eu": "Zura, Altzariak eta Kortxoa",
+        "ca": "Fusta, Moble i Suro",
+        "gl": "Madeira, Mobre e Cortiza"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la carpintería, la fabricación de muebles, el tratado de la madera y la industria del corcho. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering carpentry, furniture making, wood treatment and the cork industry. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la carpintería, la fabricación de muebles, el tratamientu de la madera y la industria del corchu. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Schreinerei, Möbelfertigung, Holzbehandlung und Korkindustrie. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la carpintería, la fabricación de muebles, el tratamiento de la madera y la industria del corcho. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, zurgintza, altzarien fabrikazioa, zuraren tratamendua eta kortxo-industria jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la fusteria, la fabricació de mobles, el tractament de la fusta i la indústria del suro. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a carpintaría, a fabricación de mobles, o tratamento da madeira e a industria da cortiza. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "MAMD010PO"
+      ]
+    },
+    {
+      "codigo": "MAP",
+      "nombre": {
+        "es": "Marítimo Pesquera",
+        "en": "Maritime and Fisheries",
+        "ast": "Marítimu Pesquera",
+        "de": "Schifffahrt und Fischerei",
+        "and": "Marítima Pesquera",
+        "eu": "Itsas eta Arrantzakoak",
+        "ca": "Marítima i Pesquera",
+        "gl": "Marítima e Pesqueira"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la navegación marítima, la pesca, la acuicultura y las operaciones portuarias. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering maritime navigation, fishing, aquaculture and port operations. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la navegación marítima, la pesca, l'acuicultura y les operaciones portuaries. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Schifffahrt, Fischerei, Aquakultur und Hafenoperations. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la navegación marítima, la pesca, la acuicultura y las operaciones portuarias. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, itsas-nabigazioa, arrantza, akuikultura eta portu-eragiketak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la navegació marítima, la pesca, l'aqüicultura i les operacions portuàries. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a navegación marítima, a pesca, a acuicultura e as operacións portuarias. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "MAPD010PO"
+      ]
+    },
+    {
+      "codigo": "QUI",
+      "nombre": {
+        "es": "Química",
+        "en": "Chemistry",
+        "ast": "Química",
+        "de": "Chemie",
+        "and": "Química",
+        "eu": "Kimika",
+        "ca": "Química",
+        "gl": "Química"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a los procesos químicos industriales, el laboratorio y el control de calidad. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering industrial chemical processes, laboratory work and quality control. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a los procesos químicos industriales, el llaboratoriu y el control de calidá. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für industrielle Chemieverfahren, Laborarbeit und Qualitätskontrolle. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a los procesos químicos industriales, el laboratorio y el control de calidad. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, industria-prozesu kimikoak, laborategiko lana eta kalitate-kontrola jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a els processos químics industrials, el laboratori i el control de qualitat. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a os procesos químicos industriais, o laboratorio e o control de calidade. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "QUID010PO"
+      ]
+    },
+    {
+      "codigo": "SAN",
+      "nombre": {
+        "es": "Sanidad",
+        "en": "Healthcare",
+        "ast": "Sanidá",
+        "de": "Gesundheitswesen",
+        "and": "Sanidá",
+        "eu": "Osasuna",
+        "ca": "Salut",
+        "gl": "Sanidade"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la atención sanitaria, los cuidados auxiliares de enfermería y la promoción de la salud. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering healthcare delivery, nursing assistance and health promotion. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a l'atención sanitaria, los cuidaos auxiliares d'enfermería y la promoción de la salú. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Gesundheitsversorgung, pflegerische Assistenz und Gesundheitsförderung. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la atención sanitaria, los cuidados auxiliares d'enfermería y la promoción de la salud. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, osasun-arreta, erizaintzako laguntza-zaintzak eta osasun-sustapena jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a l'atenció sanitària, els cuidats auxiliars d'infermeria i la promoció de la salut. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a atención sanitaria, os coidados auxiliares de enfermaría e a promoción da saúde. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "SSCE03",
+        "SAND010PO"
+      ]
+    },
+    {
+      "codigo": "SEA",
+      "nombre": {
+        "es": "Seguridad y Medioambiente",
+        "en": "Security and Environment",
+        "ast": "Seguridá y Medioambiente",
+        "de": "Sicherheit und Umwelt",
+        "and": "Seguridad y Medio Ambiente",
+        "eu": "Segurtasuna eta Ingurumena",
+        "ca": "Seguretat i Medi Ambient",
+        "gl": "Seguridade e Medio Ambiente"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la prevención de riesgos laborales, la seguridad privada y la protección ambiental. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering occupational risk prevention, private security and environmental protection. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la prevención de riesgos llaborales, la seguridá privada y la proteición ambiental. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Arbeitsschutz, private Sicherheit und Umweltschutz. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la prevención de riesgos laborales, la seguridad privada y la protección ambiental. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, laneko arriskuen prebentzioa, segurtasun pribatua eta ingurumen-babesa jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la prevenció de riscos laborals, la seguretat privada i la protecció ambiental. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a prevención de riscos laborais, a seguridade privada e a protección ambiental. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "SEAD010PO",
+        "SEAJ010PO"
+      ]
+    },
+    {
+      "codigo": "SSC",
+      "nombre": {
+        "es": "Servicios Socioculturales y a la Comunidad",
+        "en": "Sociocultural and Community Services",
+        "ast": "Servicios Socioculturales y a la Comunidá",
+        "de": "Soziokulturelle und Gemeinschaftsdienste",
+        "and": "Servicios Socioculturales y a la Comunidad",
+        "eu": "Gizarte- eta Kultura-Zerbitzuak",
+        "ca": "Serveis Socioculturals i a la Comunitat",
+        "gl": "Servizos Socioculturais e á Comunidade"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la atención social, la educación infantil, la animación sociocultural y el apoyo a la comunidad. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering social care, early childhood education, sociocultural animation and community support. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a l'atención social, la educación infantil, l'animación sociocultural y l'aposoyu a la comunidá. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Soziale Betreuung, Kindheitsbildung, soziokulturelle Animation und Gemeinschaftsarbeit. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la atención social, la educación infantil, la animación sociocultural y el apoyo a la comunidad. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, gizarte-arreta, haur-hezkuntza, animazio soziokulturala eta komunitate-laguntza jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a l'atenció social, l'educació infantil, l'animació sociocultural i el suport a la comunitat. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a atención social, a educación infantil, a animación sociocultural e o apoio á comunidade. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "SSCD010PO",
+        "SSCE03"
+      ]
+    },
+    {
+      "codigo": "TCP",
+      "nombre": {
+        "es": "Textil, Confección y Piel",
+        "en": "Textiles, Clothing and Leather",
+        "ast": "Testil, Confección y Piel",
+        "de": "Textil, Bekleidung und Leder",
+        "and": "Textil, Confección y Piel",
+        "eu": "Ehungintza, Jantzigintza eta Larrugintza",
+        "ca": "Tèxtil, Confecció i Pell",
+        "gl": "Téxtil, Confección e Pel"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la fabricación textil, la confección de prendas, el curtido y la marroquinería. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering textile manufacturing, garment making, leather tanning and leather goods. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la fabricación testil, la confección de prendes, el curtíu y la marroquinería. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Textilherstellung, Bekleidungsfertigung, Gerberei und Lederwaren. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la fabricación textil, la confección de prendas, el curtido y la marroquinería. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, ehungintza, jantzien joskintza, larruontzea eta larrugintza jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la fabricació tèxtil, la confecció de peces, l'adobament i la marroquineria. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a fabricación téxtil, a confección de pezas, o curtido e a marroquinería. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "TCPD010PO"
+      ]
+    },
+    {
+      "codigo": "TMV",
+      "nombre": {
+        "es": "Transporte y Mantenimiento de Vehículos",
+        "en": "Transport and Vehicle Maintenance",
+        "ast": "Transporte y Mantenimientu de Vehículos",
+        "de": "Verkehr und Fahrzeugwartung",
+        "and": "Transporte y Mantenimiento de Vehículos",
+        "eu": "Garraioa eta Ibilgailuen Mantentzea",
+        "ca": "Transport i Manteniment de Vehicles",
+        "gl": "Transporte e Mantemento de Vehículos"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a el transporte de personas y mercancías, la conducción profesional y el taller automotriz. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering passenger and freight transport, professional driving and automotive workshop work. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a el transporte de persones y mercancíes, la conducción profesional y el taller automotriz. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Personen- und Güterverkehr, Berufskraftfahren und Kfz-Werkstatt. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a el transporte de personas y mercancías, la conducción profesional y el taller automotriz. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, bidaiarien eta salgaien garraioa, gidaritza profesionala eta automobil-lantegia jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a el transport de persones i mercaderies, la conducció professional i el taller automòbil. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a o transporte de persoas e mercadorías, a condución profesional e o taller automóbil. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "TMVD010PO",
+        "TMVJ010PO"
+      ]
+    },
+    {
+      "codigo": "VIC",
+      "nombre": {
+        "es": "Vidrio y Cerámica",
+        "en": "Glass and Ceramics",
+        "ast": "Vidriu y Cerámica",
+        "de": "Glas und Keramik",
+        "and": "Vidrio y Cerámica",
+        "eu": "Beira eta Zeramika",
+        "ca": "Vidre i Ceràmica",
+        "gl": "Vidro e Cerámica"
+      },
+      "descripcion": {
+        "es": "Familia profesional del Catálogo de Especialidades Formativas del SEPE dedicada a la fabricación y transformación del vidrio, la cerámica y los materiales refractarios. Agrupa especialidades para la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el tejido productivo español.",
+        "en": "Professional family in the SEPE Catalogue of Training Specialisations covering glass and ceramic manufacturing and processing, and refractory materials. It brings together training pathways for vocational qualification, continuing education and reskilling, with career opportunities in the Spanish labour market.",
+        "ast": "Familia profesional del Catálogu d'Especialidaes Formatives del SEPE dedicada a la fabricación y tresformación del vidriu, la cerámica y los materiales refractarios. Axunta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salíes llaborales nel texíu productivu asturianu y español.",
+        "de": "Berufsfamilie im Katalog der Ausbildungsfachrichtungen des SEPE für Glas- und Keramikherstellung sowie feuerfeste Werkstoffe. Sie bündelt Ausbildungsgänge für die berufliche Qualifizierung, Weiterbildung und Umschulung mit Perspektiven auf dem spanischen Arbeitsmarkt.",
+        "and": "Familia profesional del Catálogo d'Especialidaes Formativas del SEPE dedicá a la fabricación y transformación del vidrio, la cerámica y los materiales refractarios. Junta especialidaes pa la cualificación, la formación continua y la reconversión profesional, con salidas laborales en el texíu productivo andaluz y español.",
+        "eu": "SEPEren Prestakuntza Espezialitateen Katalogoko lanbide-familia, beiraren eta zeramikaren fabrikazioa eta eraldaketa, eta material erregogorrak jorratzen duena. Lanbide-kualifikaziorako, etengabeko prestakuntzarako eta birgaitze profesionalerako espezialitateak biltzen ditu, Espainiako lan-merkatuan aukerak eskainiz.",
+        "ca": "Família professional del Catàleg d'Especialitats Formatives del SEPE dedicada a la fabricació i transformació del vidre, la ceràmica i els materials refractaris. Agrupa especialitats per a la qualificació, la formació contínua i la reconversió professional, amb sortides laborals al teixit productiu català i espanyol.",
+        "gl": "Familia profesional do Catálogo de Especialidades Formativas do SEPE dedicada a a fabricación e transformación do vidro, a cerámica e os materiais refractarios. Agrupa especialidades para a cualificación, a formación continua e a reconversión profesional, con saídas laborais no tecido produtivo galego e español."
+      },
+      "ejemplos_especialidades": [
+        "VICD010PO"
+      ]
+    }
+  ]
+}
