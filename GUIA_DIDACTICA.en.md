@@ -1,5 +1,7 @@
 # BuscaCursos SEPE Teaching Guide
 
+> **v1.1.0 update:** the database is stored in the user directory (no root required). Use `buscacursos actualizar --publicos` to update from public providers (SEPE/FUNDAE/CCAA/seed).
+
 > Step-by-step tutorial to learn how to search courses, read their sheets, export them, create a local pre-enrolment and keep data up to date.
 
 ## 1. Start the application

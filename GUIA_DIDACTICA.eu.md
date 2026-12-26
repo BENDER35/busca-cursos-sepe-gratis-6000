@@ -1,5 +1,7 @@
 # BuscaCursos SEPE Gida Didaktikoa
 
+> **Actualización v1.1.0:** la base de datos se guarda en el directorio del usuario (sin root). Use `buscacursos actualizar --publicos` para actualizar desde proveedores públicos (SEPE/FUNDAE/CCAA/semilla).
+
 > Pausoz pausoko tutoriala ikastaroak bilatu, fitxak irakurri, esportatu, tokiko aurre-inskripzioa egin eta datuak eguneratzeko.
 
 ## 1. Aplikazioa abiarazi

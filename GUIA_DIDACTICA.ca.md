@@ -1,5 +1,7 @@
 # Guia didàctica de BuscaCursos SEPE
 
+> **Actualización v1.1.0:** la base de datos se guarda en el directorio del usuario (sin root). Use `buscacursos actualizar --publicos` para actualizar desde proveedores públicos (SEPE/FUNDAE/CCAA/semilla).
+
 > Tutorial pas a pas per aprendre a cercar cursos, interpretar les fitxes, exportar-les, fer una preinscripció local i mantenir actualitzades les dades.
 
 ## 1. Arrencar l'aplicació
