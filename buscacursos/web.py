@@ -146,7 +146,10 @@ def crear_handler(store: Store):
                     self._json({"ok": True, "inscripcion": ins.to_dict()})
                 elif u.path == "/api/actualizar":
                     datos = self._cuerpo()
-                    informe = actualizar(store, nombres=datos.get("adaptadores") or None,
+                    nombres = datos.get("adaptadores") or None
+                    if datos.get("publicos"):
+                        nombres = ["publicos"]
+                    informe = actualizar(store, nombres=nombres,
                                          feed=datos.get("feed") or None,
                                          dry_run=bool(datos.get("dry_run", False)))
                     self._json(informe)

@@ -3,7 +3,7 @@
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")" && pwd)/.."
 RAIZ="$(cd "$RAIZ" && pwd)"
-VERSION="1.0.0"
+VERSION="1.1.0"
 TMP="${TMPDIR:-/tmp}/opencode/buscacursos-rpm"
 rm -rf "$TMP"
 mkdir -p "$TMP"/{BUILD,RPMS,SOURCES,SPECS,SRPMS} "$(dirname "$RAIZ/dist")"
@@ -34,7 +34,7 @@ chmod 755 %{buildroot}/usr/bin/buscacursos
 /usr/share/buscacursos
 /usr/share/applications/buscacursos.desktop
 %changelog
-* Fri Dec 25 2026 BuscaCursos SEPE <buscacursos@example.org> - 1.0.0-1
+* Fri Dec 25 2026 BuscaCursos SEPE <buscacursos@example.org> - 1.1.0-1
 - Primera versión estable
 EOF
 rpmbuild --define "_topdir $TMP" -bb "$TMP/SPECS/buscacursos-sepe.spec"

@@ -17,9 +17,52 @@ from .models import (
     Inscripcion,
 )
 
+import os
+import shutil
+import sys
+
 RAIZ = Path(__file__).resolve().parent.parent
-DATADIR = RAIZ / "data"
-DB_POR_DEFECTO = DATADIR / "buscacursos.db"
+DATADIR = RAIZ / "data"  # datos semilla de solo lectura (empaquetados)
+
+
+def _dir_datos_usuario() -> Path:
+    """Directorio escribible por el usuario para la BD y exportaciones.
+
+    Se usa para evitar fallos de permisos cuando la aplicación está instalada
+    en /usr/share (paquete .deb/.rpm) o en otras rutas de solo lectura.
+    Se puede forzar con la variable de entorno BUSCACURSOS_HOME.
+    """
+    env = os.environ.get("BUSCACURSOS_HOME")
+    if env:
+        return Path(env).expanduser()
+    if sys.platform == "win32":
+        base = Path(os.environ.get("APPDATA") or Path.home() / "AppData" / "Roaming")
+        return base / "BuscaCursosSEPE"
+    if sys.platform == "darwin":
+        return Path.home() / "Library" / "Application Support" / "BuscaCursosSEPE"
+    xdg = os.environ.get("XDG_DATA_HOME")
+    base = Path(xdg).expanduser() if xdg else Path.home() / ".local" / "share"
+    return base / "buscacursos"
+
+
+def _db_por_defecto() -> Path:
+    """Ruta por defecto de la BD: usuario > paquete (solo si ya es escribible)."""
+    explicita = os.environ.get("BUSCACURSOS_DB")
+    if explicita:
+        return Path(explicita).expanduser()
+    user_dir = _dir_datos_usuario()
+    user_db = user_dir / "buscacursos.db"
+    if user_db.exists():
+        return user_db
+    # Si la BD empaquetada existe y es escribible (modo portable), usarla.
+    pkg_db = DATADIR / "buscacursos.db"
+    if pkg_db.exists() and os.access(pkg_db, os.W_OK) and os.access(DATADIR, os.W_OK):
+        return pkg_db
+    # Instalación de sistema o primera ejecución: usar directorio de usuario.
+    return user_db
+
+
+DB_POR_DEFECTO = _db_por_defecto()
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS centros (
@@ -113,7 +156,16 @@ class Store:
     """Fachada de acceso a la base de datos local."""
 
     def __init__(self, db_path: Optional[Path] = None):
-        self.db_path = Path(db_path) if db_path else DB_POR_DEFECTO
+        if db_path:
+            self.db_path = Path(db_path)
+        else:
+            self.db_path = DB_POR_DEFECTO
+            # Si la BD empaquetada es de solo lectura (p. ej. /usr/share con .deb),
+            # copiarla al directorio del usuario para permitir actualizaciones.
+            pkg_db = DATADIR / "buscacursos.db"
+            if self.db_path != pkg_db and not self.db_path.exists() and pkg_db.exists():
+                self.db_path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(pkg_db, self.db_path)
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.conn = sqlite3.connect(self.db_path, check_same_thread=False, isolation_level=None)
         self.conn.row_factory = sqlite3.Row
@@ -375,6 +427,7 @@ class Store:
         return {
             "ok": integridad == "ok" and not problemas,
             "integridad_sqlite": integridad,
+            "db": str(self.db_path),
             "cursos": len(cursos),
             "centros": len(centros),
             "inscripciones": self.contar()["inscripciones"],

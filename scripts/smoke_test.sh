@@ -69,20 +69,20 @@ echo "== .NET: CLI Linux =="
 BUSCACURSOS_RAIZ="$RAIZ" "$RAIZ/dist/buscacursos-cli-linux-x64" verificar
 
 echo "== Empaquetados: DEB / RPM / ZIP / APK =="
-dpkg-deb --info "$RAIZ/dist/buscacursos-sepe_1.0.0_all.deb" | grep -E "^(Package|Version|Architecture):"
-rpm -qpi "$RAIZ/dist/buscacursos-sepe-1.0.0-1.noarch.rpm" | grep -E "^(Name|Version|Architecture):" || true
-unzip -t "$RAIZ/dist/buscacursos-sepe-1.0.0-portable.zip" | tail -1
+dpkg-deb --info "$RAIZ/dist/buscacursos-sepe_1.1.0_all.deb" | grep -E "^(Package|Version|Architecture):"
+rpm -qpi "$RAIZ/dist/buscacursos-sepe-1.1.0-1.noarch.rpm" | grep -E "^(Name|Version|Architecture):" || true
+unzip -t "$RAIZ/dist/buscacursos-sepe-1.1.0-portable.zip" | tail -1
 "$HOME/Android/Sdk/build-tools/35.0.0/apksigner" verify "$RAIZ/dist/buscacursos-sepe-android.apk"
 "$HOME/Android/Sdk/build-tools/35.0.0/aapt" dump badging "$RAIZ/dist/buscacursos-sepe-android.apk" | grep application-label
 
 echo "== ZIP portátil: ejecución =="
 rm -rf "$TMP/portable"
 mkdir -p "$TMP/portable"
-unzip -q "$RAIZ/dist/buscacursos-sepe-1.0.0-portable.zip" -d "$TMP/portable"
+unzip -q "$RAIZ/dist/buscacursos-sepe-1.1.0-portable.zip" -d "$TMP/portable"
 "$TMP/portable/portable/bin/buscacursos" verificar
 
 echo "== DEB: instalación en raíz temporal =="
-dpkg-deb -x "$RAIZ/dist/buscacursos-sepe_1.0.0_all.deb" "$TMP/debroot"
+dpkg-deb -x "$RAIZ/dist/buscacursos-sepe_1.1.0_all.deb" "$TMP/debroot"
 PYTHONPATH="$TMP/debroot/usr/share/buscacursos" python3 -m buscacursos verificar
 
 echo "TODAS LAS PRUEBAS DE HUMO HAN PASADO"

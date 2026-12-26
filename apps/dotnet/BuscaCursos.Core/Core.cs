@@ -46,12 +46,40 @@ public sealed class Core
 
     public Core(string raiz)
     {
-        _raiz = Path.GetFullPath(raiz);
+        _raiz = ResolverRaizDatos(Path.GetFullPath(raiz));
         Recargar();
         string ins = Path.Combine(_raiz, "data", "inscripciones.json");
         if (File.Exists(ins))
             foreach (var n in JsonNode.Parse(File.ReadAllText(ins))!.AsArray())
                 Inscripciones.Add(LeerInscripcion(n!));
+    }
+
+    private static string ResolverRaizDatos(string raiz)
+    {
+        string datos = Path.Combine(raiz, "data");
+        string probe = Path.Combine(datos, "cursos.json");
+        if (!File.Exists(probe)) return raiz;
+        try {
+            string test = Path.Combine(datos, ".write_test");
+            File.WriteAllText(test, "");
+            File.Delete(test);
+            return raiz;
+        } catch { /* no escribible: usar directorio de usuario */ }
+        string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+        string xdg = Environment.GetEnvironmentVariable("XDG_DATA_HOME") ?? "";
+        string baseDir = !string.IsNullOrEmpty(xdg) ? xdg : Path.Combine(home, ".local", "share");
+        string user = Path.Combine(baseDir, "buscacursos");
+        Directory.CreateDirectory(Path.Combine(user, "data"));
+        foreach (var nombre in new[] { "cursos.json", "centros.json", "familias.json", "feed_ejemplo.json" })
+        {
+            string src = Path.Combine(datos, nombre);
+            string dst = Path.Combine(user, "data", nombre);
+            if (File.Exists(src) && !File.Exists(dst)) File.Copy(src, dst);
+        }
+        string insSrc = Path.Combine(datos, "inscripciones.json");
+        string insDst = Path.Combine(user, "data", "inscripciones.json");
+        if (File.Exists(insSrc) && !File.Exists(insDst)) File.Copy(insSrc, insDst);
+        return user;
     }
 
     public static string Norm(string? texto)

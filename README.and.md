@@ -4,6 +4,8 @@
 >
 > ⚠️ Datos orientativos · Confirma siempre la convocatoria vigente en la fuente oficial
 
+> **Nota / Note:** La base de datos se guarda en el directorio del usuario (sin root/admin). Use `buscacursos actualizar --publicos` para actualizar desde proveedores públicos (SEPE/FUNDAE/CCAA/semilla). / The database is stored in the user directory (no root required). Use `buscacursos actualizar --publicos` to update from public providers.
+
 ## Qué trae
 
 - **Búsqueda avanzá** por palabras clave, texto en la descripción, requisitos, familia profesional, códigu d'especialidá, fuente (SEPE / gratis / priváu), centru, provincia, CCAA, modalidá, hores, preciu y certificación, con ordenación y facetas.
@@ -44,8 +46,8 @@ BUSCACURSOS_RAIZ="$PWD" ./dist/buscacursos-cli-linux-x64 buscar --q "python"
 ```
 
 - Android: instala `buscacursos-sepe-android.apk` o executa `bash apps/android/termux/install-termux.sh` en Termux.
-- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.0.0_all.deb` y depués `buscacursos gui`.
-- ZIP portátil: `dist/buscacursos-sepe-1.0.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
+- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.1.0_all.deb` y depués `buscacursos gui`.
+- ZIP portátil: `dist/buscacursos-sepe-1.1.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
 
 ## Usu rápido
 

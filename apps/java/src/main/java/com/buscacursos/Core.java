@@ -68,9 +68,9 @@ public final class Core {
 
     /** raiz es la carpeta con data/cursos.json y data/centros.json. */
     public Core(Path raiz) throws IOException {
-        this.raiz = raiz;
+        this.raiz = resolverRaizDatos(raiz);
         recargar();
-        Path ins = raiz.resolve("data/inscripciones.json");
+        Path ins = this.raiz.resolve("data/inscripciones.json");
         if (Files.exists(ins)) {
             JsonNode arr = MAPPER.readTree(ins.toFile());
             for (JsonNode n : arr) {
@@ -84,6 +84,33 @@ public final class Core {
     }
 
     public Path raiz() { return raiz; }
+
+    /**
+     * Si los datos empaquetados están en una ruta no escribible (p.ej. /usr/share),
+     * copia la semilla al directorio del usuario para permitir actualizaciones.
+     */
+    private static Path resolverRaizDatos(Path raiz) throws IOException {
+        Path datos = raiz.resolve("data");
+        if (Files.isWritable(datos) || !Files.exists(datos.resolve("cursos.json"))) {
+            return raiz;
+        }
+        String home = System.getProperty("user.home");
+        String xdg = System.getenv("XDG_DATA_HOME");
+        Path base = (xdg != null && !xdg.isBlank()) ? Path.of(xdg) : Path.of(home, ".local", "share");
+        Path user = base.resolve("buscacursos");
+        Files.createDirectories(user.resolve("data"));
+        for (String nombre : List.of("cursos.json", "centros.json", "familias.json", "feed_ejemplo.json")) {
+            Path src = datos.resolve(nombre);
+            Path dst = user.resolve("data").resolve(nombre);
+            if (Files.exists(src) && !Files.exists(dst)) {
+                Files.copy(src, dst);
+            }
+        }
+        Path ins = datos.resolve("inscripciones.json");
+        Path insDst = user.resolve("data").resolve("inscripciones.json");
+        if (Files.exists(ins) && !Files.exists(insDst)) Files.copy(ins, insDst);
+        return user;
+    }
 
     public void recargar() throws IOException {
         cursos.clear(); centros.clear();

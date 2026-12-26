@@ -6,5 +6,5 @@ gestionar preinscripciones locales, administrar centros de formación de
 España y actualizar el catálogo desde fuentes configurables.
 """
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 __app_name__ = "BuscaCursos SEPE · Gratis · Privados"

@@ -9,16 +9,45 @@ from .store import Store
 from .sources import ADAPTADORES, JsonFeedAdapter, SourceAdapter
 
 
+# Grupos de adaptadores para facilitar la actualización por categorías.
+GRUPOS = {
+    "publicos": ["semilla", "sepe_sede", "fundae", "ccaa"],
+    "todos": ["semilla", "sepe_sede", "fundae", "ccaa", "json_feed"],
+}
+
+
 def construir_adaptadores(nombres: Optional[Iterable[str]] = None,
                           feed: Optional[str] = None) -> List[SourceAdapter]:
-    """Instancia los adaptadores solicitados (por defecto los habilitados)."""
+    """Instancia los adaptadores solicitados.
+
+    - None: usa los habilitados por defecto.
+    - "publicos": todos los proveedores públicos (SEPE/FUNDAE/CCAA/semilla).
+    - "todos": todos los adaptadores conocidos.
+    - lista de nombres: adaptadores concretos.
+    """
     if nombres is None:
         nombres = [k for k, cls in ADAPTADORES.items() if cls.habilitado_por_defecto]
+    else:
+        nombres = list(nombres)
+        # Expandir grupos
+        expandido: List[str] = []
+        for n in nombres:
+            if n in GRUPOS:
+                expandido.extend(GRUPOS[n])
+            else:
+                expandido.append(n)
+        # Eliminar duplicados preservando orden
+        visto = set()
+        nombres = []
+        for n in expandido:
+            if n not in visto:
+                visto.add(n)
+                nombres.append(n)
     out: List[SourceAdapter] = []
     for nombre in nombres:
         cls = ADAPTADORES.get(nombre)
         if cls is None:
-            raise ValueError(f"Adaptador desconocido: {nombre} (disponibles: {', '.join(ADAPTADORES)})")
+            raise ValueError(f"Adaptador desconocido: {nombre} (disponibles: {', '.join(ADAPTADORES)} | grupos: {', '.join(GRUPOS)})")
         out.append(JsonFeedAdapter(feed) if nombre == "json_feed" else cls())
     return out
 

@@ -4,6 +4,8 @@
 >
 > ⚠️ Datu orientagarriak · Berretsi beti deialdi indarrean dagoena iturri ofizialean
 
+> **Nota / Note:** La base de datos se guarda en el directorio del usuario (sin root/admin). Use `buscacursos actualizar --publicos` para actualizar desde proveedores públicos (SEPE/FUNDAE/CCAA/semilla). / The database is stored in the user directory (no root required). Use `buscacursos actualizar --publicos` to update from public providers.
+
 ## Zer barne hartzen du
 
 - **Bilaketa aurreratua** gako-hitz, deskribapen-testu, baldintza, lanbide-familia, espezialitate-kode, iturri (SEPE / doakoa / pribatua), zentro, probintzia, autonomia-erkidego, modalitate, ordu, prezio eta ziurtagiriaren arabera, ordenazioa eta facetak barne.
@@ -44,8 +46,8 @@ BUSCACURSOS_RAIZ="$PWD" ./dist/buscacursos-cli-linux-x64 buscar --q "python"
 ```
 
 - Android: instalatu `buscacursos-sepe-android.apk` edo exekutatu `bash apps/android/termux/install-termux.sh` Termuxen.
-- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.0.0_all.deb` eta gero `buscacursos gui`.
-- ZIP portátil: `dist/buscacursos-sepe-1.0.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
+- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.1.0_all.deb` eta gero `buscacursos gui`.
+- ZIP portátil: `dist/buscacursos-sepe-1.1.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
 
 ## Erabilera azkarra
 

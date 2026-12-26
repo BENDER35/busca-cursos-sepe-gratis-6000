@@ -11,7 +11,7 @@
 - **Export** a course description to **PDF** and **DOCX**, and multiple selections to **CSV** (also PDF/DOCX/JSON via CLI and web API).
 - **Sign up for a course**: validated basic form (DNI/NIE check letter, email, phone, GDPR) that stores a **local pre-enrolment** and generates a printable PDF/DOCX sheet.
 - **Directory of training centres across Spain** (all autonomous communities, Ceuta and Melilla; public, subsidised and private centres).
-- **Updater** for courses and centres from the local seed, JSON/CSV feeds (local or URL), and best-effort adapters for the SEPE e-office and FUNDAE.
+- **Updater** for courses and centres from the local seed, JSON/CSV feeds (local or URL), regional public providers (CCAA registry in `data/feeds_ccaa.json`) and best-effort adapters for the SEPE e-office and FUNDAE. **No admin/root required**: the database is stored in the user directory (`~/.local/share/buscacursos/` on Linux, `%APPDATA%\BuscaCursosSEPE\` on Windows).
 - **Data verification** (SQLite integrity, keys, referenced centre, valid sources, families).
 - **Cross-platform**: Python (Windows/Linux/macOS/Termux), Java 17+ (Swing + CLI), .NET 10 (CLI + WinForms) and Android (Termux and APK).
 - **GUI and command line**: Tkinter desktop GUI, local web GUI, interactive TUI menu and full CLI.
@@ -44,8 +44,8 @@ BUSCACURSOS_RAIZ="$PWD" ./dist/buscacursos-cli-linux-x64 buscar --q "python"
 ```
 
 - Android: install `buscacursos-sepe-android.apk` or run `bash apps/android/termux/install-termux.sh` in Termux.
-- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.0.0_all.deb` then `buscacursos gui`.
-- ZIP portátil: `dist/buscacursos-sepe-1.0.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
+- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.1.0_all.deb` then `buscacursos gui`.
+- ZIP portátil: `dist/buscacursos-sepe-1.1.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
 
 ## Quick start
 

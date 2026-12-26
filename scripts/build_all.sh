@@ -5,7 +5,7 @@ RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$RAIZ"
 DIST="$RAIZ/dist"
 STAGE="${TMPDIR:-/tmp}/opencode/buscacursos-stage"
-VERSION="1.0.0"
+VERSION="1.1.0"
 mkdir -p "$DIST"
 rm -rf "$STAGE"; mkdir -p "$STAGE"
 

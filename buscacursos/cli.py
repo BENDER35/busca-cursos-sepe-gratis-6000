@@ -198,6 +198,9 @@ def cmd_centros(store: Store, args: argparse.Namespace) -> int:
 
 def cmd_actualizar(store: Store, args: argparse.Namespace) -> int:
     nombres = args.adaptador or None
+    # --publicos es atajo para todos los proveedores públicos (SEPE/FUNDAE/CCAA/semilla)
+    if getattr(args, "publicos", False):
+        nombres = ["publicos"]
     informe = actualizar(store, nombres=nombres, feed=args.feed, dry_run=args.dry_run)
     print(json.dumps(informe, ensure_ascii=False, indent=2))
     return 0
@@ -297,7 +300,17 @@ def cmd_interactivo(store: Store, args: argparse.Namespace) -> int:
                 texto = input("Buscar centro por texto (Enter=todos): ").strip()
                 print(_tabla_centros(buscar_centros(store.listar_centros(), texto)))
             elif op == "6":
-                cmd_actualizar(store, argparse.Namespace(adaptador=None, feed=None, dry_run=False))
+                print("Adaptadores: [1] semilla  [2] públicos (SEPE/FUNDAE/CCAA/semilla)  [3] todos")
+                modo = input("Elija (Enter=2): ").strip() or "2"
+                nombres = None
+                if modo == "1":
+                    nombres = ["semilla"]
+                elif modo == "3":
+                    nombres = ["todos"]
+                else:
+                    nombres = ["publicos"]
+                feed = input("Feed JSON/CSV opcional (Enter=ninguno): ").strip() or None
+                cmd_actualizar(store, argparse.Namespace(adaptador=nombres, feed=feed, dry_run=False, publicos=False))
             elif op == "7":
                 cmd_verificar(store, argparse.Namespace())
             elif op == "8":
@@ -375,8 +388,12 @@ def construir_parser() -> argparse.ArgumentParser:
     ce.set_defaults(func=cmd_centros)
 
     ac = sub.add_parser("actualizar", help="Actualiza centros y cursos desde los adaptadores")
-    ac.add_argument("--adaptador", nargs="+", choices=["semilla", "json_feed", "sepe_sede", "fundae"])
+    ac.add_argument("--adaptador", nargs="+",
+                    choices=["semilla", "json_feed", "sepe_sede", "fundae", "ccaa", "publicos", "todos"],
+                    help="Adaptadores a ejecutar. 'publicos' = semilla+sepe_sede+fundae+ccaa. 'todos' incluye json_feed.")
     ac.add_argument("--feed", help="Ruta o URL del feed JSON/CSV para json_feed")
+    ac.add_argument("--publicos", action="store_true",
+                    help="Atajo para actualizar desde todos los proveedores públicos disponibles")
     ac.add_argument("--dry-run", action="store_true", help="Simula sin modificar la BD")
     ac.set_defaults(func=cmd_actualizar)
 

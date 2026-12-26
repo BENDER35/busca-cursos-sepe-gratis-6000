@@ -2,7 +2,7 @@
 # Genera el paquete Debian/Ubuntu (.deb) de BuscaCursos SEPE.
 set -euo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
-VERSION="1.0.0"
+VERSION="1.1.0"
 OUT="${1:-$RAIZ/dist/buscacursos-sepe_${VERSION}_all.deb}"
 TMP="${TMPDIR:-/tmp}/opencode/buscacursos-deb"
 rm -rf "$TMP"

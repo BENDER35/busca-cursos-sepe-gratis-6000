@@ -11,7 +11,7 @@
 - **Exportación** de la descripción de un curso a **PDF** y **DOCX**, y de selecciones múltiples a **CSV** (también PDF/DOCX/JSON desde la CLI y la API web).
 - **Darse de alta en el curso**: formulario básico validado (DNI/NIE con letra de control, email, teléfono, RGPD) que guarda una **preinscripción local** y genera una ficha imprimible en PDF/DOCX.
 - **Base de datos de centros de formación de España** (todas las CCAA, Ceuta y Melilla; centros públicos, concertados y privados).
-- **Actualizador** de cursos y centros desde la semilla local, feeds JSON/CSV (locales o URL), y adaptadores de mejor esfuerzo para la sede electrónica del SEPE y FUNDAE.
+- **Actualizador** de cursos y centros desde la semilla local, feeds JSON/CSV (locales o URL), proveedores públicos autonómicos (CCAA, registro en `data/feeds_ccaa.json`) y adaptadores de mejor esfuerzo para la sede electrónica del SEPE y FUNDAE. **No requiere permisos de administrador**: la base de datos se guarda en el directorio del usuario (`~/.local/share/buscacursos/` en Linux, `%APPDATA%\BuscaCursosSEPE\` en Windows).
 - **Verificación de datos** (integridad SQLite, claves, centro referenciado, fuentes válidas, familias).
 - **Multiplataforma**: Python (Windows/Linux/macOS/Termux), Java 17+ (Swing + CLI), .NET 10 (CLI + WinForms) y Android (Termux y APK).
 - **Entorno gráfico y de comando**: GUI Tkinter, GUI web local, menú TUI interactivo y CLI completa.
@@ -44,8 +44,8 @@ BUSCACURSOS_RAIZ="$PWD" ./dist/buscacursos-cli-linux-x64 buscar --q "python"
 ```
 
 - Android: instale `buscacursos-sepe-android.apk` o ejecute `bash apps/android/termux/install-termux.sh` en Termux.
-- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.0.0_all.deb` y luego `buscacursos gui`.
-- ZIP portátil: `dist/buscacursos-sepe-1.0.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
+- Linux (Debian/Ubuntu): `sudo dpkg -i dist/buscacursos-sepe_1.1.0_all.deb` y luego `buscacursos gui`.
+- ZIP portátil: `dist/buscacursos-sepe-1.1.0-portable.zip` (inclúe datos, documentación, lanzadores e executables).
 
 ## Uso rápido
 

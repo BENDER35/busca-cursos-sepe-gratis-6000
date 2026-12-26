@@ -379,6 +379,16 @@ class BuscaCursosGUI:
         except Exception as exc:
             messagebox.showerror("Error", str(exc))
 
+    def actualizar_publicos(self) -> None:
+        try:
+            informe = actualizar(self.store, nombres=["publicos"], feed=self.feed_var.get().strip() or None)
+            self.log.delete("1.0", "end")
+            self.log.insert("1.0", json.dumps(informe, ensure_ascii=False, indent=2))
+            self.buscar()
+            self.buscar_centros()
+        except Exception as exc:
+            messagebox.showerror("Error", str(exc))
+
     def verificar_datos(self) -> None:
         informe = self.store.verificar()
         self.log.delete("1.0", "end")

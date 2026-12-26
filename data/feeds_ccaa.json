@@ -1,0 +1,25 @@
+{
+  "descripcion": "Registro de feeds públicos por Comunidad Autónoma. Añada aquí endpoints JSON/CSV oficiales (mismo formato que data/feed_ejemplo.json) para importar cursos/centros de cada CCAA. Los campos 'url' pueden ser rutas locales o URLs https.",
+  "formato_esperado": {"cursos": [], "centros": []},
+  "feeds": [
+    {"ccaa": "Andalucía", "nombre": "Junta de Andalucía - Formación para el Empleo (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/andalucia.json", "enabled": false, "nota": "Portal: https://www.juntadeandalucia.es/empleoformacionytrabajoautonomo/"},
+    {"ccaa": "Aragón", "nombre": "INAEM Aragón - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/aragon.json", "enabled": false, "nota": "Portal: https://inaem.aragon.es/"},
+    {"ccaa": "Principado de Asturias", "nombre": "SEPEPA Asturias - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/asturias.json", "enabled": false, "nota": "Portal: https://www.asturias.es/"},
+    {"ccaa": "Illes Balears", "nombre": "SOIB Illes Balears - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/baleares.json", "enabled": false, "nota": "Portal: https://soib.es/"},
+    {"ccaa": "Canarias", "nombre": "SCE Canarias - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/canarias.json", "enabled": false, "nota": "Portal: https://www.gobiernodecanarias.org/empleo/"},
+    {"ccaa": "Cantabria", "nombre": "EMCAN Cantabria - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/cantabria.json", "enabled": false, "nota": "Portal: https://www.empleacantabria.es/"},
+    {"ccaa": "Castilla-La Mancha", "nombre": "SEPECAM Castilla-La Mancha - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/castilla_la_mancha.json", "enabled": false, "nota": "Portal: https://www.castillalamancha.es/"},
+    {"ccaa": "Castilla y León", "nombre": "ECYL Castilla y León - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/castilla_y_leon.json", "enabled": false, "nota": "Portal: https://empleocastillayleon.jcyl.es/"},
+    {"ccaa": "Cataluña", "nombre": "SOC Catalunya - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/cataluna.json", "enabled": false, "nota": "Portal: https://serveiocupacio.gencat.cat/"},
+    {"ccaa": "Comunitat Valenciana", "nombre": "LABORA Comunitat Valenciana - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/comunitat_valenciana.json", "enabled": false, "nota": "Portal: https://labora.gva.es/"},
+    {"ccaa": "Extremadura", "nombre": "SEXPE Extremadura - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/extremadura.json", "enabled": false, "nota": "Portal: https://extremaduratrabaja.juntaex.es/"},
+    {"ccaa": "Galicia", "nombre": "Emprego Galicia - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/galicia.json", "enabled": false, "nota": "Portal: https://emprego.xunta.gal/"},
+    {"ccaa": "La Rioja", "nombre": "Servicio Riojano de Empleo - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/la_rioja.json", "enabled": false, "nota": "Portal: https://www.larioja.org/empleo/"},
+    {"ccaa": "Comunidad de Madrid", "nombre": "Comunidad de Madrid - Formación para el Empleo (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/madrid.json", "enabled": false, "nota": "Portal: https://www.comunidad.madrid/servicios/empleo/"},
+    {"ccaa": "Región de Murcia", "nombre": "SEF Región de Murcia - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/murcia.json", "enabled": false, "nota": "Portal: https://sefcarm.es/"},
+    {"ccaa": "Comunidad Foral de Navarra", "nombre": "SNE-NL Nafarroa - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/navarra.json", "enabled": false, "nota": "Portal: https://www.navarra.es/home_es/Temas/Empleo+y+Economia/Empleo/"},
+    {"ccaa": "País Vasco / Euskadi", "nombre": "Lanbide Euskadi - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/pais_vasco.json", "enabled": false, "nota": "Portal: https://www.lanbide.euskadi.eus/"},
+    {"ccaa": "Ceuta", "nombre": "Servicio Público de Empleo de Ceuta - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/ceuta.json", "enabled": false, "nota": "Portal: https://www.ceuta.es/"},
+    {"ccaa": "Melilla", "nombre": "Servicio Público de Empleo de Melilla - Formación (añadir endpoint JSON/CSV)", "url": "feeds_ccaa/melilla.json", "enabled": false, "nota": "Portal: https://www.melilla.es/"}
+  ]
+}

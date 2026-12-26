@@ -16,6 +16,8 @@ cp "$RAIZ/README.md" "$HOME/buscacursos/" 2>/dev/null || true
 cat > "$HOME/bin/buscacursos" <<'EOF'
 #!/data/data/com.termux/files/usr/bin/bash
 export PYTHONPATH="$HOME/buscacursos"
+export BUSCACURSOS_HOME="$HOME/.local/share/buscacursos"
+mkdir -p "$BUSCACURSOS_HOME"
 cd "$HOME/buscacursos"
 if [ "$1" = "gui" ] || [ "$1" = "web" ]; then
   echo "Abriendo interfaz web local en http://127.0.0.1:8080/"
